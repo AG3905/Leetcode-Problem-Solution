@@ -10,7 +10,7 @@ class Solution {
         // result = Math.max(result,Math.abs((long)nums[0]*nums[n-1]));
 
         long num1 = 0l;
-        long num2 = 02;
+        long num2 = 0l;
 
         for(int i : nums){
             i = Math.abs(i);
